@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.2 — Final maintenance and deprecation release
+
+- Update Google Cloud Logging to v1.22.0 and refresh imported Go dependencies.
+- Update golangci-lint GitHub Action to v10.
+- Deprecate the module in favour of standard-library `log/slog`; document Cloud Logging migration, severity mapping, HTTP and trace fields, and explicit API transport differences.
+- Preserve all existing public logger functionality without an API-breaking change.
+
 ## v0.1.1 — CI compatibility maintenance
 
 - Update the Gitleaks GitHub Action from v2 to the Node 24-compatible v3, incorporating Dependabot PR #19.

@@ -1,3 +1,7 @@
+// Package gaelogger wraps Google Cloud Logging and local stderr logging.
+//
+// Deprecated: Use log/slog for structured logging or the official Cloud
+// Logging client for explicit API writes. See the repository README for migration.
 package gaelogger
 
 import (
